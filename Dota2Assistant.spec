@@ -1,11 +1,11 @@
 # -*- mode: python ; coding: utf-8 -*-
-
+# Build the single-file Windows app:  pyinstaller Dota2Assistant.spec
 
 a = Analysis(
     ['Dota2Assistant.py'],
     pathex=[],
     binaries=[],
-    datas=[],
+    datas=[('icon.ico', '.'), ('voice/*.wav', 'voice')],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
@@ -23,11 +23,11 @@ exe = EXE(
     a.datas,
     [],
     name='Dota2Assistant',
+    icon=['icon.ico'],
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,
-    upx=True,
-    upx_exclude=[],
+    upx=False,
     runtime_tmpdir=None,
     console=False,
     disable_windowed_traceback=False,
