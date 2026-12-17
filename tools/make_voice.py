@@ -10,7 +10,7 @@ a phrase changes or a different voice is wanted.
     # https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0
     python tools/make_voice.py <folder with those two files> [voice] [output folder]
 
-Voice: a calm, level, lower-pitched female voice, in the style of an aircraft
+Voice: a warm, clear, mid-pitched female voice, in the style of an aircraft
 cockpit callout. Urgent calls are spoken a little faster than advisory ones,
 because speaking rate is what listeners hear as urgency.
 """
@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from timings import all_phrases, clip_name  # noqa: E402
 
-VOICE = "bf_emma"
+VOICE = "af_heart"
 SPEED = 1.08
 URGENT = {"Stack now": 1.22}  # phrase -> speed
 RATE_OUT = 48000              # the rate sound cards run at; avoids resampling on playback

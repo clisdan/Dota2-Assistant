@@ -41,9 +41,9 @@ If Dota 2 was already open when you first started the app, restart Dota 2 once s
 
 ## The voice
 
-The alerts are short recorded clips in a calm, level, lower-pitched female voice, in the style of an aircraft cockpit callout: a few fixed phrases, always worded the same way, with the one urgent call ("Stack now") spoken a little faster than the advisory ones. Press **Test** to hear it, and set the volume with the slider.
+The alerts are short recorded clips in a warm, clear female voice, in the style of an aircraft cockpit callout: a few fixed phrases, always worded the same way, with the one urgent call ("Stack now") spoken a little faster than the advisory ones. Press **Test** to hear it, and set the volume with the slider.
 
-The clips were generated with [Kokoro](https://github.com/hexgrad/kokoro), an open-source speech model (voice `bf_emma`), by `tools/make_voice.py`. They ship with the app, so it sounds the same on every PC. A phrase without a clip falls back to the Windows voice.
+The clips were generated with [Kokoro](https://github.com/hexgrad/kokoro), an open-source speech model (voice `af_heart`), by `tools/make_voice.py`. They ship with the app, so it sounds the same on every PC. A phrase without a clip falls back to the Windows voice.
 
 ## The overlay
 
